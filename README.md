@@ -2,7 +2,6 @@
 
 **Miembros del grupo:**
 - Pablo Lozano
-- Javier Yustres
 
 ## Descripción breve
 Este proyecto simula el procesamiento concurrente de pedidos en una tienda online usando métodos asíncronos (@Async). Cada pedido se procesa en un hilo independiente y las tareas transversales como auditoría, control de rendimiento y manejo de excepciones se implementan con AOP.
